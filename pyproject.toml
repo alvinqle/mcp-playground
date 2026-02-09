@@ -1,0 +1,19 @@
+[project]
+name = "mcp-playground"
+version = "0.1.0"
+description = "A locally-hosted MCP server connecting to personal Google account via FastMCP"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=3.0.0b2",
+    "google-api-python-client",
+    "google-auth-httplib2",
+    "google-auth-oauthlib",
+    "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff",
+    "pytest",
+    "pytest-asyncio",
+]
