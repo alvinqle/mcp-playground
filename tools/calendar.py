@@ -5,11 +5,6 @@ from datetime import datetime, timedelta, timezone
 from auth.google_auth import calendar_service
 
 
-# ---------------------------------------------------------------------------
-# MCP Tools (registered in server.py)
-# ---------------------------------------------------------------------------
-
-
 def list_calendars() -> list[dict]:
     """List all calendars accessible by the authenticated account.
 
